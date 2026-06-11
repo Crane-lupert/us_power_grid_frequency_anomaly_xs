@@ -5,10 +5,10 @@
 Phase 0 cheap-kill 2-3 days, $0 LLM. anchor-free Y1-style + Texas Uri arXiv 2210.16905 single-paper bridge.
 
 ## Quick links
-- Pre-bootstrap review (THE SoT): `D:/vscode/meta-harness/audits/2026-06-07-U76-power-grid-bootstrap-review.md`
-- Autopilot prompt (SoT): `D:/vscode/meta-harness/audits/2026-06-07-U76-autopilot-prompt.txt`
-- Stage B deep verify: `D:/vscode/meta-harness/audits/2026-06-06-iter6-stage-B-deep-verify-U75-U77.md` §3
-- Governance hub: `D:/vscode/meta-harness/`
+- Pre-bootstrap review (THE SoT): `<internal>/meta-harness/audits/2026-06-07-U76-power-grid-bootstrap-review.md`
+- Autopilot prompt (SoT): `<internal>/meta-harness/audits/2026-06-07-U76-autopilot-prompt.txt`
+- Stage B deep verify: `<internal>/meta-harness/audits/2026-06-06-iter6-stage-B-deep-verify-U75-U77.md` §3
+- Governance hub: `<internal>/meta-harness/`
 
 ## Status
 - Bootstrapped: 2026-06-07

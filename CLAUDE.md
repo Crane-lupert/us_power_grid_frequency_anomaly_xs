@@ -8,10 +8,10 @@
 
 ## Source-of-truth pointers
 
-- **Pre-bootstrap review (THE SoT)**: `D:/vscode/meta-harness/audits/2026-06-07-U76-power-grid-bootstrap-review.md`
-- **Stage B deep verify**: `D:/vscode/meta-harness/audits/2026-06-06-iter6-stage-B-deep-verify-U75-U77.md` §3
-- **Autopilot prompt SoT** (per `launch-bootstrap-protocol.md` Rule 1): `D:/vscode/meta-harness/audits/2026-06-07-U76-autopilot-prompt.txt`
-- **Phase 1 autopilot prompt SoT**: `D:/vscode/meta-harness/audits/2026-06-07-U76-phase1-autopilot-prompt.txt`
+- **Pre-bootstrap review (THE SoT)**: `<internal>/meta-harness/audits/2026-06-07-U76-power-grid-bootstrap-review.md`
+- **Stage B deep verify**: `<internal>/meta-harness/audits/2026-06-06-iter6-stage-B-deep-verify-U75-U77.md` §3
+- **Autopilot prompt SoT** (per `launch-bootstrap-protocol.md` Rule 1): `<internal>/meta-harness/audits/2026-06-07-U76-autopilot-prompt.txt`
+- **Phase 1 autopilot prompt SoT**: `<internal>/meta-harness/audits/2026-06-07-U76-phase1-autopilot-prompt.txt`
 
 ## Operational guardrails (P1 anti-pattern only framing 2026-06-07)
 
@@ -31,22 +31,22 @@
 ## 4-layer governance (mandatory)
 
 ### (a) WRDS access — local dump path only (Rule 6)
-- `E:/wrds-data-courier/output/dump/<schema>.<table>.csv.gz` 파일만 read
+- `<wrds-dump>/output/dump/<schema>.<table>.csv.gz` 파일만 read
 - `wrds.Connection()` / `.pgpass` / `WRDS_USER` / `WRDS_PASS` lookup 금지
-- 데이터 가용성 = `D:/vscode/meta-harness/data/wrds-dump-usability-snapshot.md` §B fully-real schemas 만 자유 cite
+- 데이터 가용성 = `<internal>/meta-harness/data/wrds-dump-usability-snapshot.md` §B fully-real schemas 만 자유 cite
 - 사용 schemas (§B PASS verified):
   - `crsp_a_stock.dsf_v2` 4.42 GB REAL (utility + IPP 주가)
   - `comp_na_daily_all.funda` 295 MB REAL (firm fundamentals)
 
 ### (b) LLM call — portfolio-coordination only (Rule 6)
 - `OPENROUTER_API_KEY` / `ANTHROPIC_API_KEY` / `OPENAI_API_KEY` direct lookup 금지
-- 모든 LLM call: `from shared_utils.openrouter_client import OpenRouterClient` (`D:/vscode/portfolio-coordination/shared-utils/`)
+- 모든 LLM call: `from shared_utils.openrouter_client import OpenRouterClient` (`<internal>/portfolio-coordination/shared-utils/`)
 - Cross-LLM ensemble: `from shared_utils.llm_ensemble import dispatch_ensemble`
 - **본 candidate Phase 0 = $0 LLM** (numerical time-series signal, no LLM needed)
 
 ### (c) External-API reachability (Rule 7 CDP corroboration)
 - urllib non-200 (403/503) → Playwright + Chrome via CDP corroboration 의무 BEFORE HARD KILL fire
-- `D:/vscode/meta-harness/templates/external-api-reachability-corroboration.py`
+- `<internal>/meta-harness/templates/external-api-reachability-corroboration.py`
 - 본 candidate Day-0 verify 대상: FNET/GridEye `fnetpublic.utk.edu` academic-tier access (urllib + CDP)
 - DOE-417 / NERC / OpenEI = FREE public, anomaly catalog 미포함
 
@@ -58,12 +58,12 @@
 
 ## Skills imported (@import meta-harness)
 
-@D:/vscode/meta-harness/skills/karpathy-guidelines/SKILL.md
-@D:/vscode/meta-harness/skills/abandon-criteria/SKILL.md
-@D:/vscode/meta-harness/skills/drift-watchdog/SKILL.md
-@D:/vscode/meta-harness/skills/protected-long-task/SKILL.md
-@D:/vscode/meta-harness/skills/inter-repo-autonomy/SKILL.md
-@D:/vscode/meta-harness/skills/repo-autonomy-overnight/SKILL.md
+@<internal>/meta-harness/skills/karpathy-guidelines/SKILL.md
+@<internal>/meta-harness/skills/abandon-criteria/SKILL.md
+@<internal>/meta-harness/skills/drift-watchdog/SKILL.md
+@<internal>/meta-harness/skills/protected-long-task/SKILL.md
+@<internal>/meta-harness/skills/inter-repo-autonomy/SKILL.md
+@<internal>/meta-harness/skills/repo-autonomy-overnight/SKILL.md
 
 ## §0.4 Risks (mandatory caveat per `monitor-list.md` §3)
 
@@ -86,10 +86,10 @@
 
 ## Cross-reference
 
-- `D:/vscode/meta-harness/CLAUDE.md` — meta-harness governance hub
-- `D:/vscode/meta-harness/docs/portfolio-research-rules.md` §1.5 alpha-primary + §1.5.7 Y1 anomaly + §1.7 anchor faithfulness + §1.8 design family
-- `D:/vscode/meta-harness/templates/launch-bootstrap-protocol.md` Rules 1-11
-- `D:/vscode/meta-harness/templates/reference-validation-checklist.md`
-- `D:/vscode/meta-harness/audits/2026-05-31-Y1-ais-maritime-LAYER-A-LOCKED-close-report.md` (Y1 precedent)
+- `<internal>/meta-harness/CLAUDE.md` — meta-harness governance hub
+- `<internal>/meta-harness/docs/portfolio-research-rules.md` §1.5 alpha-primary + §1.5.7 Y1 anomaly + §1.7 anchor faithfulness + §1.8 design family
+- `<internal>/meta-harness/templates/launch-bootstrap-protocol.md` Rules 1-11
+- `<internal>/meta-harness/templates/reference-validation-checklist.md`
+- `<internal>/meta-harness/audits/2026-05-31-Y1-ais-maritime-LAYER-A-LOCKED-close-report.md` (Y1 precedent)
 
 **End of CLAUDE.md (≤200 lines).**

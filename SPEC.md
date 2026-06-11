@@ -2,8 +2,8 @@
 
 **Status**: Phase 0 entry
 **Bootstrapped**: 2026-06-07
-**Source-of-truth review**: `D:/vscode/meta-harness/audits/2026-06-07-U76-power-grid-bootstrap-review.md` (THE SoT — full 4-section review + 9-step probe design)
-**Autopilot prompt SoT**: `D:/vscode/meta-harness/audits/2026-06-07-U76-autopilot-prompt.txt`
+**Source-of-truth review**: `<internal>/meta-harness/audits/2026-06-07-U76-power-grid-bootstrap-review.md` (THE SoT — full 4-section review + 9-step probe design)
+**Autopilot prompt SoT**: `<internal>/meta-harness/audits/2026-06-07-U76-autopilot-prompt.txt`
 
 본 SPEC 는 pointer 역할. 실제 4-section research design + 9-step probe + Lock 숫자 등 모든 항목은 위 SoT review audit 에 lock 되어 있음 (`launch-bootstrap-protocol.md` Rule 1 SoT principle).
 
